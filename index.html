@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<title>Conexión perdida</title>
+<style>
+:root{color-scheme:dark;--bg:#07111f;--panel:#0d1b2d;--line:#1d3854;--blue:#56c8ff;--muted:#9bb0c5}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#12304b 0,transparent 55%),linear-gradient(135deg,#050b14,#081827);color:#eaf5ff;font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background-image:linear-gradient(#5bcaff0a 1px,transparent 1px),linear-gradient(90deg,#5bcaff0a 1px,transparent 1px);background-size:32px 32px;pointer-events:none}
+main{width:min(720px,calc(100% - 32px));margin:0 auto;padding:54px 0 90px;position:relative}
+.status{display:inline-flex;align-items:center;gap:9px;border:1px solid #28516b;background:#0b2031;padding:7px 12px;border-radius:99px;color:#a8ddf5;font-size:12px;letter-spacing:.11em;text-transform:uppercase}
+.dot{width:7px;height:7px;border-radius:50%;background:#55e6b0;box-shadow:0 0 12px #55e6b0}
+h1{font-size:clamp(38px,10vw,72px);line-height:1.04;letter-spacing:-.055em;margin:28px 0 15px;text-shadow:0 0 28px #3dbdff55;animation:glitch 5s infinite}
+@keyframes glitch{0%,94%,100%{transform:translate(0)}95%{transform:translate(2px,-1px)}97%{transform:translate(-2px,1px)}}
+.lead{font-size:17px;color:#b8cadd;max-width:610px}
+.panel{margin-top:30px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#10243aee,#091625ee);padding:22px;box-shadow:0 18px 60px #0005}
+.terminal{font:13px/1.9 ui-monospace,SFMono-Regular,Consolas,monospace;color:#9ebbd0}
+.terminal b{color:#65d5ff;font-weight:600}.terminal .ok{color:#68e0b0}
+h2{font-size:20px;margin:0 0 8px}p{margin:0 0 12px}.muted{color:var(--muted);font-size:14px}
+.message{margin-top:22px;border-top:1px solid var(--line);padding-top:22px}
+.placeholder{padding:16px;border:1px dashed #34516a;border-radius:12px;color:#9fb4c8;background:#081522}
+.gmail{display:flex;justify-content:center;align-items:center;gap:11px;width:100%;margin-top:20px;padding:14px 18px;border-radius:12px;background:#eaf5ff;color:#10243a;text-decoration:none;font-weight:700;transition:transform .2s,box-shadow .2s}
+.gmail:hover{transform:translateY(-2px);box-shadow:0 8px 28px #55caff35}.gmail svg{width:21px;height:21px}
+.note{font-size:12px;color:#91a9bd;text-align:center;margin-top:12px}
+footer{position:fixed;right:18px;bottom:14px;color:#7892a9;font-size:12px;letter-spacing:.08em}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="inicio">
+<div class="status"><span class="dot"></span> conexión recuperada · archivo de clase</div>
+<h1>CONEXIÓN<br>PERDIDA<span style="color:#56c8ff">.</span></h1>
+<p class="lead">Ha pasado tiempo desde la última vez que coincidimos. Este pequeño rincón es para volver a conectar con aquella clase y saber qué ha sido de cada uno.</p>
+<section class="panel terminal" aria-label="Estado de conexión">
+<div><b>root@reencuentro</b>:~$ iniciar_conexión</div>
+<div>Buscando recuerdos de la antigua clase...</div>
+<div>Comprobando señal entre compañeros...</div>
+<div class="ok">Estado: posibilidad de reencuentro detectada.</div>
+<div><b>Objetivo</b>: volver a hablar. Sin presión.</div>
+</section>
+<section class="panel message" id="mensaje">
+<h2>Un mensaje para la antigua clase</h2>
+<p class="muted">Hay algo que Mael quiere contaros:</p>
+<div class="placeholder">Próximamente: el mensaje que Mael quiere compartir con vosotros.</div>
+<a class="gmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mcarber2308%40g.educaand.es&amp;su=%C2%A1Cu%C3%A1nto%20tiempo%21&amp;body=Hola%20Mael%2C%20Soy%20______%20y%20hace%20tiempo%20que%20no%20hablamos%2C%20si%20quieres%20me%20das%20tu%20n%C3%BAmero%20y%20ya%20hablamos%20o%20como%20quieras." target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285f4" d="M2 6.5A2.5 2.5 0 0 1 4.5 4h15A2.5 2.5 0 0 1 22 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 17.5z"/><path fill="#fff" d="M4 7l8 6 8-6v2l-8 6-8-6z"/><path fill="#ea4335" d="M4 6l8 6 8-6v2l-8 6-8-6z"/></svg>
+Escribir a Mael con Gmail
+</a>
+<div class="note">Se abrirá un borrador de Gmail. Completa tu nombre antes de enviarlo; no se envía automáticamente.</div>
+</section>
+</main>
+<footer>DE MAEL · CONEXIÓN ESTABLECIDA</footer>
+</body>
+</html>
